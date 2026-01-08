@@ -19,7 +19,7 @@ function App() {
     <div className="counter">
      <h1>Counter App</h1>
      <br></br>
-     <label>count: {count}</label>
+      <p>Count: {count}</p>
     <br></br>
 <br></br>
     <div>
